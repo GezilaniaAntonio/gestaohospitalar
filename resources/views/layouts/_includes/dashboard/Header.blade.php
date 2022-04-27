@@ -14,6 +14,7 @@
 
     {{-- sweetalert --}}
     <link rel="stylesheet" href="/css/sweetalert2.css">
+    <link rel="stylesheet" href="/css/app.css">
     <script src="/js/sweetalert2.all.min.js"></script>
 
 
