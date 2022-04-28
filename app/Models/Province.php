@@ -10,11 +10,9 @@ class Province extends Model
 {
     use HasFactory;
     use SoftDeletes;
-    protected $table = 'province';
-    public $fillable = [
-        'name'
+    public $table = "provinces";
+    protected $guarded = ['id'];
 
-    ];
     /**
      * The attributes that should be mutated to dates.
      *

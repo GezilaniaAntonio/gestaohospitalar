@@ -13,7 +13,7 @@ class CreatePatientTransferTable extends Migration
      */
     public function up()
     {
-        Schema::create('patient_transfer', function (Blueprint $table) {
+        Schema::create('patient_transfers', function (Blueprint $table) {
             $table->id();
             
             $table->unsignedBigInteger('fk_patients_id');
