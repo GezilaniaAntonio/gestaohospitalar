@@ -1,4 +1,4 @@
-
+</main>
 @if (session('create'))
     <script>
         Swal.fire({
@@ -73,6 +73,33 @@
 </script>
 
 
+<!-- SCRIPTS -->
+<!-- Global Required Scripts Start -->
+<script src="/dashboard/js/jquery-3.3.1.min.js"></script>
+<script src="/dashboard/js/popper.min.js"></script>
+<script src="/dashboard/js/bootstrap.min.js"></script>
+<script src="/dashboard/js/perfect-scrollbar.js"> </script>
+<script src="/dashboard/js/jquery-ui.min.js"> </script>
+
+<!-- Global Required Scripts End -->
+<script src="/dashboard/js/d3.v3.min.js"> </script>
+<script src="/dashboard/js/topojson.v1.min.js"> </script>
+<script src="/dashboard/js/datamaps.all.min.js"> </script>
+
+
+<!-- Page Specific Scripts Start -->
+<script src="/dashboard/js/slick.min.js"> </script>
+<script src="/dashboard/js/moment.js"> </script>
+<script src="/dashboard/js/jquery.webticker.min.js"> </script>
+<script src="/dashboard/js/Chart.bundle.min.js"> </script>
+<script src="/dashboard/js/index-chart.js"> </script>
+
+<!-- Page Specific Scripts Finish -->
+<script src="/dashboard/js/calendar.js"></script>
+<!-- medboard core JavaScript -->
+<script src="/dashboard/js/framework.js"></script>
+<!-- Settings -->
+<script src="/dashboard/js/settings.js"></script>
 </body>
 
 </html>
