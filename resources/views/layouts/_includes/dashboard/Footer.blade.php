@@ -73,6 +73,9 @@
 </script>
 
 
+{{-- Modais Essenciais --}}
+@include('extra.modals.index')
+
 <!-- SCRIPTS -->
 <!-- Global Required Scripts Start -->
 <script src="/dashboard/js/jquery-3.3.1.min.js"></script>
